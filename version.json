@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.8.4",
-  "apk": "https://drive.usercontent.google.com/download?id=1oKASiszyiUUivDlVf6P7lmzWR94IrFph&export=download&confirm=t",
-  "notes": "المشغّل: اسم المقطع وسطره بقوا على نفس الحد من اليمين، والفراغ اللي قبل شريط التقدم اتقلّل، وصف قائمة التشغيل رجع له رقمه وعلامة التشغيل بقت جنبه، وسطر الوقت ظاهر تحت الشريط وبقى على نفس حد الكارت."
+  "versionCode": 13,
+  "versionName": "0.8.5",
+  "apk": "https://drive.usercontent.google.com/download?id=1v1xdxsJO3mPn7wqGO4W1i3h8LwjuT5qN&export=download&confirm=t",
+  "notes": "المشغّل: سطر الوقت بقى على نفس حد الكارت، والاسم والسطر اللي تحته على حد واحد من اليمين، والفراغ اللي قبل شريط التقدم اتقلّل، وصف قائمة التشغيل رجع له رقمه وعلامة التشغيل بقت جنبه. وكمان التحديث من جوه التطبيق بقى ينزّل الملف الصح ويعرض المثبّت على طول."
 }
