@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.8.10",
-  "apk": "https://drive.usercontent.google.com/download?id=1zLWJ1kSAsPNKaMtZAfeZU_M6cg_-K3fM&export=download&confirm=t",
-  "notes": "الاستوديو: الكارت اللي بتصممه بيتحفظ أول بأول ويرجع زي ما سيبته بعد ما تقفل التطبيق أو الموبايل. وحذف أي عنصر بقى حقيقي وبعد سؤال «إزالة العنصر؟ مش هيترجع»، والإلغاء بيسيبه زي ما هو. والتكبير بإصبعين بقى بيبدأ من مكان ما لمست الكارت، وفي زر واحد بيطبّق التصميم على الودجت اللي على الشاشة."
+  "versionCode": 18,
+  "versionName": "0.8.11",
+  "apk": "https://drive.usercontent.google.com/download?id=1eAOxDb1bm6dO9hUUrjTZoQxjtjJYFWNa&export=download&confirm=t",
+  "notes": "الحذف بقى إخفاء: العنصر بيختفي من الكارت ويفضل في القائمة بحالة «مخفي»، وزرار «ظاهر» بيرجّعه، فمفيش عنصر بيضيع. وفيه زرار «تراجع» بيرجّع آخر خطوة. والأذكار مابقتش ترجع لوحدها على الكارت بعد إعادة التشغيل."
 }
