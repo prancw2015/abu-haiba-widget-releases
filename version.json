@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.8.13",
-  "apk": "https://drive.usercontent.google.com/download?id=1ZxEoDLQvLVShenukh-8moWcnb4Pos2ob&export=download&confirm=t",
-  "notes": "تاب «الصور» بقى شغال: ٨ خلفيات للكارت بتدرّجات وأسماء، ودوسة على أي خلفية بتحطها على كل الكروت اللي على الشاشة. وفيه كمان عناصر الاستوديو الجديدة: نص تاني، وإيموجي، وصورة من جهازك، ونسخة احتياطية للإعدادات (صدّر كل الإعدادات / استرجع من ملف)."
+  "versionCode": 21,
+  "versionName": "0.8.14",
+  "apk": "https://drive.usercontent.google.com/download?id=1sZn8uUyk-AFWmyxHsos4T9CewzvZJh_y&export=download&confirm=t",
+  "notes": "اسم ملف النسخة الاحتياطية بقى فيه التاريخ والوقت، فملفين مش بيدوسوا على بعض. والتطبيق بيحتفظ بنسخة من آخر تصدير جوّاه. وصف طبقة الصورة بقى «صورة» بدل مسار الملف الداخلي."
 }
