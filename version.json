@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.8.14",
-  "apk": "https://drive.usercontent.google.com/download?id=1sZn8uUyk-AFWmyxHsos4T9CewzvZJh_y&export=download&confirm=t",
-  "notes": "اسم ملف النسخة الاحتياطية بقى فيه التاريخ والوقت، فملفين مش بيدوسوا على بعض. والتطبيق بيحتفظ بنسخة من آخر تصدير جوّاه. وصف طبقة الصورة بقى «صورة» بدل مسار الملف الداخلي."
+  "versionCode": 22,
+  "versionName": "0.8.15",
+  "apk": "https://drive.usercontent.google.com/download?id=1Yt7S0713N1Y11A5Cggo6T5hbytO5qEjQ&export=t&confirm=t",
+  "notes": "الدوسة على الكارت بقت مقسومة: الساعة تفتح تطبيق الساعة، والتاريخ يفتح التقويم، وسطر الطقس يفتح الطقس، وأي مكان فاضي في الكارت مبقى من غير دوسة ومش بيفتح التطبيق. والتطبيق بقى شايف تطبيقات الساعة والتقويم والطقس على أندرويد 11+."
 }
