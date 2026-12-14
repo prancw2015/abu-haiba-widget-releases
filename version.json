@@ -1,6 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.8.25",
-  "apk": "https://drive.usercontent.google.com/download?id=1DVBorGoPTnt0yAL2yWyDHe-uckRExTay&export=download&confirm=t",
-  "notes": "إصلاح تموضع أزرار المشغل — التالي والسابق بقوا في أماكنهم الصح ومش بيرجعوا لزرار التشغيل، والتموضع بقى مستقل عن اللانشر."
+  "versionCode": 37,
+  "versionName": "0.8.29",
+  "apk": "https://drive.usercontent.google.com/download?id=1ewROTnD9wqaxTabSn9rVQswOy3kUaAcu&export=download&confirm=t",
+  "notes": "إصلاح: سويتش الكشيدة بقى يطلّع سطر المقدار والشريط، والسويتش يبدأ على ٥٠٪. إصلاح: سطر المقدار والشريط اتنقلوا جوه الكارت تحت السويتش بدل آخر الشاشة. جديد: كارت مواقيت الصلاة بمقاس ٤×٦.",
+  "notes_en": "Fix: the kashida switch now reveals the amount row and slider, and the switch starts at 50%. Fix: the amount row and slider moved inside the card under the switch instead of the end of the screen. New: prayer times card in the 4x6 size."
 }
