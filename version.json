@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "0.8.24",
-  "apk": "https://drive.usercontent.google.com/download?id=1GZWjyuQFNNZ0TjhgdUenbn9MpUYLSw-h&export=download&confirm=t",
-  "notes": "إصلاح في كارت التاريخ الهجري العريض: الخط الفاصل كان بيدخل في سطر الشهر لما اسم الشهر يبقى طويل (زي ربيع الأوّل وجمادى الآخرة). بقى الخط وحد العمود على نفس الخط، وفي مسافة على جنبيه، وسطر الشهر والسنة بيتقصّر على عرض عموده، فمفيش تداخل بينهم. ونفس الإصلاح اتعمل في كارت الصلاة العريض، اللي كان فيه نفس الاحتمال إن سطر طويل يلمس الخط."
+  "versionCode": 33,
+  "versionName": "0.8.25",
+  "apk": "https://drive.usercontent.google.com/download?id=1DVBorGoPTnt0yAL2yWyDHe-uckRExTay&export=download&confirm=t",
+  "notes": "إصلاح تموضع أزرار المشغل — التالي والسابق بقوا في أماكنهم الصح ومش بيرجعوا لزرار التشغيل، والتموضع بقى مستقل عن اللانشر."
 }
