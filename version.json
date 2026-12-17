@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "0.8.37",
-  "apk": "https://drive.usercontent.google.com/download?id=1j_eTS3sAimKVN5Vk_MK1DIZB2kiHR436&export=download&confirm=t",
-  "notes": "إصلاح: أرقام الساعة في الكارت العريض بقت بنفس لون أرقام الكارت الكبير في كل الثيمات السبعة — كانت بتاخد لون النص بدل لون التمييز، ففي الثيم الذهبي كانت تطلع كريمي بدل ذهبي.",
-  "notes_en": "Fix: the wide clock card's digits now use the same colour as the tall card's in all seven themes. They were taking the text colour instead of the accent, so in the gold theme they came out cream instead of gold."
+  "versionCode": 47,
+  "versionName": "0.8.39",
+  "apk": "https://drive.usercontent.google.com/download?id=1LxnWUyqgvm6Gg8b3FuG6Uq3yga7ETPqK&export=download&confirm=t",
+  "notes": "جديد: ستروك (إطار) على النص لكل عنصر لوحده — اليوم والشهر والهجري والساعة والرقم. بتختار لونه من أربع (مفيش/أساسي/ثانوي/مميز) وتخانته بسلايدر من ٠ لـ٣٠٪ من حجم خط العنصر، فالإطار بيكبر ويصغر مع النص. القسم الجديد اسمه «الستروك لكل عنصر» تحت قسم اللون.",
+  "notes_en": "New: an outline on the text of each element on its own - day, month, Hijri, clock and number. Pick its colour from four (none / main ink / second ink / accent) and its thickness with a slider from 0 to 30% of that element's text size, so the outline grows and shrinks with the text. The new section is 'outline per element', under the colour section."
 }
