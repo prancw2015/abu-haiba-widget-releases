@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.8.41",
-  "apk": "https://drive.usercontent.google.com/download?id=1I_4Fhst30s8tYl3ZeXpc6a4vKdoAlGRJ&export=download&confirm=t",
-  "notes": "تصميم «الوقت بس» بقى ليه صورة معاينة ثابتة جوه التطبيق، فبيبان بشكله في المعرض وفي شاشة اختيار الودجت من غير ما يستنى رسم المعاينة.",
-  "notes_en": "The 'time only' design now carries a static preview image, so it shows its real look in the gallery and in the widget picker without waiting for a preview to be drawn."
+  "versionCode": 50,
+  "versionName": "0.8.42",
+  "apk": "https://drive.usercontent.google.com/download?id=1uN5D3-0FNlbZ_aHV90Lj_ium2GoBX2U0&export=download&confirm=t",
+  "notes": "تصميم «الوقت بس» بقى بمقاسين: ٤×٢ و٢×٢، ولكل مقاس صورة معاينة بتظهر في المعرض وفي شاشة اختيار الودجت. وإصلاح مهم: كان الودجت المتركّب على الشاشة الرئيسية بيطلع فاضي (أرقام بحجم صفر) بعد ما الإعدادات تتحفظ وتترجع تتحمّل — ده كان بيأثر على أرقام الساعة في الكروت كلها، واتصلح من أصله.",
+  "notes_en": "The 'time only' design now comes in two sizes, 4x2 and 2x2, each with a preview image that shows in the gallery and the widget picker. Important fix: a placed widget could come out blank (its clock digits at size zero) once its settings were saved and read back - this affected the clock digits on every card, and it is fixed at the root."
 }
