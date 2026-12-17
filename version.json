@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.8.30",
-  "apk": "https://drive.usercontent.google.com/download?id=1cIYWbOGlTXYPYKY6o7Dtj55W6sJUr1dR&export=download&confirm=t",
-  "notes": "الكشيدة بقت تشمل كبسولتي التاريخ وسطر الصلاة القادمة على كارت الساعة الكبير، وسطر التاريخ الهجري واسم الشهر الميلادي على التناظرية العريضة. إصلاح: أسماء الشهور القصيرة زي «رجب» كانت ما بتتطوّلش خالص.",
-  "notes_en": "Kashida now covers the two date capsules and the next-prayer line on the clock card, and the Hijri date line and the Gregorian month name on the wide analog. Fix: short month names such as \"Rajab\" never stretched at all."
+  "versionCode": 39,
+  "versionName": "0.8.31",
+  "apk": "https://drive.usercontent.google.com/download?id=1CtMX4-BQrT0edB7BsYUsK6JsgmXM6s_X&export=download&confirm=t",
+  "notes": "اسم اليوم في التناظرية الطويلة بقى في سطر لوحده، فخيار الكشيدة بقى يشتغل فيه زي باقي التصاميم، والتاريخ الميلادي والهجري بقوا سطرين تحته.",
+  "notes_en": "The day name on the tall analog now has its own line, so the kashida option reaches it like the other designs, with the Gregorian and Hijri dates on two lines under it."
 }
