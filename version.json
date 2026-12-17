@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "0.8.34",
-  "apk": "https://drive.usercontent.google.com/download?id=1WJ7XjxU5AXIZHMqocqlj_UHCxL-hlZ49&export=download&confirm=t",
-  "notes": "الحجم لكل عنصر: تقدر تكبّر أو تصغّر اسم اليوم، أو أرقام الساعة، أو التواريخ لوحدهم من ٥٠٪ لـ٢٠٠٪ من غير ما تغيّر حجم باقي الكارت، من قسم «الحجم لكل عنصر» في الإعدادات.",
-  "notes_en": "Size per element: make the day name, the clock digits or the dates bigger or smaller on their own (50% to 200%) without changing the rest of the card, from the new size-per-element section in the settings."
+  "versionCode": 43,
+  "versionName": "0.8.35",
+  "apk": "https://drive.usercontent.google.com/download?id=1e5b_GBC1s_VHIPTcuhiYJJMmugR2MZj4&export=download&confirm=t",
+  "notes": "لون لكل عنصر: تقدر تدي اسم اليوم أو أرقام الساعة أو التواريخ لون لوحدهم (أساسي/ثانوي/مميز) والباقي يفضل على لون الكارت. وإصلاح: أقصى نسبة للكشيدة كانت بتنهار لـ١٪ في الأيام اللي اسمها طويل (زي الخميس)، فالشريط كان يبان ميت — دلوقتي النسبة ثابتة وبتوصل ١٠٠٪ مهما كان اليوم.",
+  "notes_en": "Colour per element: give the day name, the clock digits or the dates their own colour (main/second/accent) while the rest keeps the card's colour. Fix: the kashida maximum used to collapse to 1% on the days with a long name (Thursday), so the slider looked dead; it is now steady and reaches 100% on every day."
 }
