@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.8.39",
-  "apk": "https://drive.usercontent.google.com/download?id=1LxnWUyqgvm6Gg8b3FuG6Uq3yga7ETPqK&export=download&confirm=t",
-  "notes": "جديد: ستروك (إطار) على النص لكل عنصر لوحده — اليوم والشهر والهجري والساعة والرقم. بتختار لونه من أربع (مفيش/أساسي/ثانوي/مميز) وتخانته بسلايدر من ٠ لـ٣٠٪ من حجم خط العنصر، فالإطار بيكبر ويصغر مع النص. القسم الجديد اسمه «الستروك لكل عنصر» تحت قسم اللون.",
-  "notes_en": "New: an outline on the text of each element on its own - day, month, Hijri, clock and number. Pick its colour from four (none / main ink / second ink / accent) and its thickness with a slider from 0 to 30% of that element's text size, so the outline grows and shrinks with the text. The new section is 'outline per element', under the colour section."
+  "versionCode": 48,
+  "versionName": "0.8.40",
+  "apk": "https://drive.usercontent.google.com/download?id=1rc8zDFqd5ZqtH2Km6iZaOZF-9FDsn3_k&export=download&confirm=t",
+  "notes": "جديد: تصميم «الوقت بس» — رقم واحد كبير لوحده على الشاشة، من غير كارت ولا إطار ولا تفاصيل. بياخد إعدادات التطبيق زي أي تصميم تاني: ١٢/٢٤ ساعة، أرقام عربية أو لاتينية، وخط ومقاس ولون وستروك العنصر. التمان تصاميم القديمة زي ما هي.",
+  "notes_en": "New: the 'time only' design - one large number on its own, with no card, no border and no details. It follows the app's settings like any other design: 12/24 hour, Arabic or Latin digits, and the element's font, size, colour and outline. The eight existing designs are unchanged."
 }
