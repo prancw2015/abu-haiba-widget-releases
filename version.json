@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.8.31",
-  "apk": "https://drive.usercontent.google.com/download?id=1CtMX4-BQrT0edB7BsYUsK6JsgmXM6s_X&export=download&confirm=t",
-  "notes": "اسم اليوم في التناظرية الطويلة بقى في سطر لوحده، فخيار الكشيدة بقى يشتغل فيه زي باقي التصاميم، والتاريخ الميلادي والهجري بقوا سطرين تحته.",
-  "notes_en": "The day name on the tall analog now has its own line, so the kashida option reaches it like the other designs, with the Gregorian and Hijri dates on two lines under it."
+  "versionCode": 40,
+  "versionName": "0.8.32",
+  "apk": "https://drive.usercontent.google.com/download?id=1lIOIlvXsztlaQj0LeJSVg-k0PMxoXkyc&export=download&confirm=t",
+  "notes": "قسم «لكل عنصر» بقى شغال في كل التصاميم: تقدر تدي اسم اليوم أو أرقام الساعة خط لوحده، والباقي يفضل على خط الكارت. (كان موجود في الإعدادات لكن الرسم ما كانش بيقراه في كارت الساعة وكارت الاستايل والخط العربي.)",
+  "notes_en": "The per-element section now works on every design: you can give the day name or the clock digits their own font while the rest of the card keeps the card's font. (The setting was there but the clock card, the clock-style card and the calligraphy card ignored it.)"
 }
