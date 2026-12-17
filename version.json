@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "0.8.36",
-  "apk": "https://drive.usercontent.google.com/download?id=1dCW_zlHVyX1UMTsX_TlI9B5swbu4dH7a&export=download&confirm=t",
-  "notes": "ثيم «ذهبي» جديد في اختيار الألوان: خلفية سودا دافية، نص كريمي، وأرقام الكارت ومؤشر الصلاة القادمة بالذهبي — نفس شكل ودجت أبو حيبة القديم. بيشتغل على كل التصاميم زي باقي الألوان الستة.",
-  "notes_en": "New gold theme in the colour picker: warm black background, cream text, gold clock digits and gold next-prayer marker, the look of the old ABU HAIBA CLOCK widget. It applies to every design like the other six colours."
+  "versionCode": 45,
+  "versionName": "0.8.37",
+  "apk": "https://drive.usercontent.google.com/download?id=1j_eTS3sAimKVN5Vk_MK1DIZB2kiHR436&export=download&confirm=t",
+  "notes": "إصلاح: أرقام الساعة في الكارت العريض بقت بنفس لون أرقام الكارت الكبير في كل الثيمات السبعة — كانت بتاخد لون النص بدل لون التمييز، ففي الثيم الذهبي كانت تطلع كريمي بدل ذهبي.",
+  "notes_en": "Fix: the wide clock card's digits now use the same colour as the tall card's in all seven themes. They were taking the text colour instead of the accent, so in the gold theme they came out cream instead of gold."
 }
