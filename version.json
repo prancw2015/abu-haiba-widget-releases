@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "0.8.29",
-  "apk": "https://drive.usercontent.google.com/download?id=1ewROTnD9wqaxTabSn9rVQswOy3kUaAcu&export=download&confirm=t",
-  "notes": "إصلاح: سويتش الكشيدة بقى يطلّع سطر المقدار والشريط، والسويتش يبدأ على ٥٠٪. إصلاح: سطر المقدار والشريط اتنقلوا جوه الكارت تحت السويتش بدل آخر الشاشة. جديد: كارت مواقيت الصلاة بمقاس ٤×٦.",
-  "notes_en": "Fix: the kashida switch now reveals the amount row and slider, and the switch starts at 50%. Fix: the amount row and slider moved inside the card under the switch instead of the end of the screen. New: prayer times card in the 4x6 size."
+  "versionCode": 38,
+  "versionName": "0.8.30",
+  "apk": "https://drive.usercontent.google.com/download?id=1cIYWbOGlTXYPYKY6o7Dtj55W6sJUr1dR&export=download&confirm=t",
+  "notes": "الكشيدة بقت تشمل كبسولتي التاريخ وسطر الصلاة القادمة على كارت الساعة الكبير، وسطر التاريخ الهجري واسم الشهر الميلادي على التناظرية العريضة. إصلاح: أسماء الشهور القصيرة زي «رجب» كانت ما بتتطوّلش خالص.",
+  "notes_en": "Kashida now covers the two date capsules and the next-prayer line on the clock card, and the Hijri date line and the Gregorian month name on the wide analog. Fix: short month names such as \"Rajab\" never stretched at all."
 }
