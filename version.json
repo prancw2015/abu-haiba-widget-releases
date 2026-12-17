@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "0.8.33",
-  "apk": "https://drive.usercontent.google.com/download?id=1BXjPacq1AHKzLkEz5zF53WvlosS4Eq2N&export=download&confirm=t",
-  "notes": "إصلاح تداخل النص في كارت الساعة بمقاس ٤×٢: اسم اليوم والتاريخ الميلادي والهجري وسطر المكان بقوا أربع سطور منفصلة جوه الكارت بدل ما كانوا متراكبين على بعض. ومعاه نفس اللي في 0.8.32: قسم «لكل عنصر» بقى شغال في كل التصاميم (خط لوحده لاسم اليوم أو أرقام الساعة).",
-  "notes_en": "Fix: the 4x2 clock-style card drew its day name, Gregorian date, Hijri date and place line on top of each other; they now sit on four separate lines inside the card. Includes 0.8.32: the per-element font setting now works on every design."
+  "versionCode": 42,
+  "versionName": "0.8.34",
+  "apk": "https://drive.usercontent.google.com/download?id=1WJ7XjxU5AXIZHMqocqlj_UHCxL-hlZ49&export=download&confirm=t",
+  "notes": "الحجم لكل عنصر: تقدر تكبّر أو تصغّر اسم اليوم، أو أرقام الساعة، أو التواريخ لوحدهم من ٥٠٪ لـ٢٠٠٪ من غير ما تغيّر حجم باقي الكارت، من قسم «الحجم لكل عنصر» في الإعدادات.",
+  "notes_en": "Size per element: make the day name, the clock digits or the dates bigger or smaller on their own (50% to 200%) without changing the rest of the card, from the new size-per-element section in the settings."
 }
