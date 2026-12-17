@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.8.40",
-  "apk": "https://drive.usercontent.google.com/download?id=1rc8zDFqd5ZqtH2Km6iZaOZF-9FDsn3_k&export=download&confirm=t",
-  "notes": "جديد: تصميم «الوقت بس» — رقم واحد كبير لوحده على الشاشة، من غير كارت ولا إطار ولا تفاصيل. بياخد إعدادات التطبيق زي أي تصميم تاني: ١٢/٢٤ ساعة، أرقام عربية أو لاتينية، وخط ومقاس ولون وستروك العنصر. التمان تصاميم القديمة زي ما هي.",
-  "notes_en": "New: the 'time only' design - one large number on its own, with no card, no border and no details. It follows the app's settings like any other design: 12/24 hour, Arabic or Latin digits, and the element's font, size, colour and outline. The eight existing designs are unchanged."
+  "versionCode": 49,
+  "versionName": "0.8.41",
+  "apk": "https://drive.usercontent.google.com/download?id=1I_4Fhst30s8tYl3ZeXpc6a4vKdoAlGRJ&export=download&confirm=t",
+  "notes": "تصميم «الوقت بس» بقى ليه صورة معاينة ثابتة جوه التطبيق، فبيبان بشكله في المعرض وفي شاشة اختيار الودجت من غير ما يستنى رسم المعاينة.",
+  "notes_en": "The 'time only' design now carries a static preview image, so it shows its real look in the gallery and in the widget picker without waiting for a preview to be drawn."
 }
