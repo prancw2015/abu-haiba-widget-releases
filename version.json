@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.8.35",
-  "apk": "https://drive.usercontent.google.com/download?id=1e5b_GBC1s_VHIPTcuhiYJJMmugR2MZj4&export=download&confirm=t",
-  "notes": "لون لكل عنصر: تقدر تدي اسم اليوم أو أرقام الساعة أو التواريخ لون لوحدهم (أساسي/ثانوي/مميز) والباقي يفضل على لون الكارت. وإصلاح: أقصى نسبة للكشيدة كانت بتنهار لـ١٪ في الأيام اللي اسمها طويل (زي الخميس)، فالشريط كان يبان ميت — دلوقتي النسبة ثابتة وبتوصل ١٠٠٪ مهما كان اليوم.",
-  "notes_en": "Colour per element: give the day name, the clock digits or the dates their own colour (main/second/accent) while the rest keeps the card's colour. Fix: the kashida maximum used to collapse to 1% on the days with a long name (Thursday), so the slider looked dead; it is now steady and reaches 100% on every day."
+  "versionCode": 44,
+  "versionName": "0.8.36",
+  "apk": "https://drive.usercontent.google.com/download?id=1dCW_zlHVyX1UMTsX_TlI9B5swbu4dH7a&export=download&confirm=t",
+  "notes": "ثيم «ذهبي» جديد في اختيار الألوان: خلفية سودا دافية، نص كريمي، وأرقام الكارت ومؤشر الصلاة القادمة بالذهبي — نفس شكل ودجت أبو حيبة القديم. بيشتغل على كل التصاميم زي باقي الألوان الستة.",
+  "notes_en": "New gold theme in the colour picker: warm black background, cream text, gold clock digits and gold next-prayer marker, the look of the old ABU HAIBA CLOCK widget. It applies to every design like the other six colours."
 }
