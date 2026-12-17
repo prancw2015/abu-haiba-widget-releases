@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "0.8.32",
-  "apk": "https://drive.usercontent.google.com/download?id=1lIOIlvXsztlaQj0LeJSVg-k0PMxoXkyc&export=download&confirm=t",
-  "notes": "قسم «لكل عنصر» بقى شغال في كل التصاميم: تقدر تدي اسم اليوم أو أرقام الساعة خط لوحده، والباقي يفضل على خط الكارت. (كان موجود في الإعدادات لكن الرسم ما كانش بيقراه في كارت الساعة وكارت الاستايل والخط العربي.)",
-  "notes_en": "The per-element section now works on every design: you can give the day name or the clock digits their own font while the rest of the card keeps the card's font. (The setting was there but the clock card, the clock-style card and the calligraphy card ignored it.)"
+  "versionCode": 41,
+  "versionName": "0.8.33",
+  "apk": "https://drive.usercontent.google.com/download?id=1BXjPacq1AHKzLkEz5zF53WvlosS4Eq2N&export=download&confirm=t",
+  "notes": "إصلاح تداخل النص في كارت الساعة بمقاس ٤×٢: اسم اليوم والتاريخ الميلادي والهجري وسطر المكان بقوا أربع سطور منفصلة جوه الكارت بدل ما كانوا متراكبين على بعض. ومعاه نفس اللي في 0.8.32: قسم «لكل عنصر» بقى شغال في كل التصاميم (خط لوحده لاسم اليوم أو أرقام الساعة).",
+  "notes_en": "Fix: the 4x2 clock-style card drew its day name, Gregorian date, Hijri date and place line on top of each other; they now sit on four separate lines inside the card. Includes 0.8.32: the per-element font setting now works on every design."
 }
