@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "0.8.42",
-  "apk": "https://drive.usercontent.google.com/download?id=1uN5D3-0FNlbZ_aHV90Lj_ium2GoBX2U0&export=download&confirm=t",
-  "notes": "تصميم «الوقت بس» بقى بمقاسين: ٤×٢ و٢×٢، ولكل مقاس صورة معاينة بتظهر في المعرض وفي شاشة اختيار الودجت. وإصلاح مهم: كان الودجت المتركّب على الشاشة الرئيسية بيطلع فاضي (أرقام بحجم صفر) بعد ما الإعدادات تتحفظ وتترجع تتحمّل — ده كان بيأثر على أرقام الساعة في الكروت كلها، واتصلح من أصله.",
-  "notes_en": "The 'time only' design now comes in two sizes, 4x2 and 2x2, each with a preview image that shows in the gallery and the widget picker. Important fix: a placed widget could come out blank (its clock digits at size zero) once its settings were saved and read back - this affected the clock digits on every card, and it is fixed at the root."
+  "versionCode": 51,
+  "versionName": "0.8.43",
+  "apk": "https://drive.usercontent.google.com/download?id=1cEu-AR7JvgFxutCBSIAbkB3gPg7cI2TF&export=download&confirm=t",
+  "notes": "إصلاح مهم: الودجت المتركّب على الشاشة الرئيسية كان بيتجمّد على الدقيقة اللي اتركّب فيها — الساعة كانت بتتحسب صح كل دقيقة لكن الصورة الجديدة ما كانتش بتوصل للشاشة، فالأرقام تفضل ثابتة. دلوقتي بتتحدّث كل دقيقة زي المتوقع.",
+  "notes_en": "Important fix: a widget placed on the home screen stayed frozen on the minute it was pinned - the clock was drawn correctly every minute, but the new picture never reached the screen, so the digits never moved. It now updates every minute."
 }
