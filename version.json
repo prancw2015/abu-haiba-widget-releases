@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "0.8.43",
-  "apk": "https://drive.usercontent.google.com/download?id=1cEu-AR7JvgFxutCBSIAbkB3gPg7cI2TF&export=download&confirm=t",
-  "notes": "إصلاح مهم: الودجت المتركّب على الشاشة الرئيسية كان بيتجمّد على الدقيقة اللي اتركّب فيها — الساعة كانت بتتحسب صح كل دقيقة لكن الصورة الجديدة ما كانتش بتوصل للشاشة، فالأرقام تفضل ثابتة. دلوقتي بتتحدّث كل دقيقة زي المتوقع.",
-  "notes_en": "Important fix: a widget placed on the home screen stayed frozen on the minute it was pinned - the clock was drawn correctly every minute, but the new picture never reached the screen, so the digits never moved. It now updates every minute."
+  "versionCode": 52,
+  "versionName": "0.8.44",
+  "apk": "https://drive.usercontent.google.com/download?id=1WTsABQBgU8C9RoEH_o_dOhp_tjT8rH3V&export=download&confirm=t",
+  "notes": "تصميم جديد في المعرض: «الكلوك الدهبي» — ثيم ABU HAIBA CLOCK القديم بلونه الدهبي، بثلاث مقاسات: ٢×٢ (الساعة واسم اليوم)، ٤×٢ (والتاريخين والصلاة القادمة)، ٤×٦ (والطقس وسطر الأذكار). الألوان والحجم والخط لكل عنصر من جوه التطبيق زي باقي التصاميم، والرندر 1:1 من غير أي تمدد.",
+  "notes_en": "A new design in the gallery: 'Gold Clock' - the old ABU HAIBA CLOCK look in its gold colours, in three sizes: 2x2 (the clock and the day), 4x2 (plus both dates and the next prayer), 4x6 (plus the weather and an adhkar line). Colours, size and font for every part are set inside the app like the other designs, and the card renders 1:1 with no stretching."
 }
