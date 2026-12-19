@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "0.8.45",
-  "apk": "https://drive.usercontent.google.com/download?id=1UTUFvXN7grukEWp6gFUDjufKYtCgCBvT&export=download&confirm=t",
-  "notes": "تاب الرياضة بقى شغال: مباريات اليوم للدوريات الإنجليزي والإسباني والإيطالي والسعودي، بأسماء الفرق وميعاد البداية أو النتيجة لو المباراة خلصت، وميعاد البداية بتوقيت تليفونك. المصدر ESPN (site.api.espn.com) ومكتوب في آخر التاب. الدوري المصري لسه من غير مصدر مجاني موثوق، ومكتوب جنبه «المصدر مش متاح للدوري ده دلوقتي» بدل ما يبان فاضي.",
-  "notes_en": "The sports tab now works: today's matches for the English, Spanish, Italian and Saudi leagues, with team names and either the kick-off time or the final score, in your phone's own time zone. Source: ESPN (site.api.espn.com), named at the foot of the tab. The Egyptian league has no free, documented source yet, so it shows 'the source is unavailable for this league right now' instead of an empty section."
+  "versionCode": 54,
+  "versionName": "0.8.46",
+  "apk": "https://drive.usercontent.google.com/download?id=1la9KdFJkX6W5HkIkG3h5BgMCPDkPy6jK&export=download&confirm=t",
+  "notes": "تاب «الحي» بقى فيه خلفية حية حقيقية: سما بتتحوّل مع ساعات اليوم (فجر، نهار، مغرب، ليل) وشرايط ضوء ناعمة بتتحرك ببطء فوقها. بتترسم بالكود بالكامل — مفيش صور ولا فيديو، وبتوقف لوحدها لما الشاشة تنطفي. فيها زرار «خلّيها خلفية الشاشة» بيحطها على الشاشة الرئيسية والقفل.",
+  "notes_en": "The live tab now has a real live wallpaper: a sky that changes with the hours of the day (dawn, day, dusk, night) with soft bands of light drifting slowly across it. It is drawn entirely in code - no pictures and no video - and it stops on its own when the screen goes off. Its button puts it on the home screen and the lock screen."
 }
